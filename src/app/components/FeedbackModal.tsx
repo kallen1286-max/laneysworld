@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import { X, CheckCircle, MessageSquare, Send, Loader2 } from 'lucide-react';
-import { toast } from 'sonner@2.0.3';
+import { toast } from 'sonner';
 import { trackEvent } from '../utils/analytics';
 
 const SERVER_URL = import.meta.env.VITE_API_URL ?? '';

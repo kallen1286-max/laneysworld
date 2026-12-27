@@ -32,7 +32,6 @@ const SOURCES = {
   }
 };
 
-const DONATION_URL = 'https://www.gofundme.com/f/morgans-fight-to-find-a-cure-for-bpan';
 
 export function ScienceFlowchart() {
   return (
