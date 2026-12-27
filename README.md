@@ -297,9 +297,7 @@ laneysworld/
 ├── pnpm-lock.yaml
 ├── pnpm-workspace.yaml       # root + server/
 ├── vite.config.ts            # figma:asset/ resolver, React, Tailwind
-├── postcss.config.mjs
 ├── index.html                # SEO meta, OG/Twitter, JSON-LD structured data
-├── default_shadcn_theme.css
 ├── public/                   # Copied verbatim to dist/ root
 │   ├── robots.txt
 │   ├── sitemap.xml
@@ -333,6 +331,8 @@ laneysworld/
 │   │   ├── brand/            # Horizon Wordmark SVGs (light/dark variants)
 │   │   └── [photos].png      # Optimized hero/photo images
 │   └── styles/
+│       ├── index.css         # Stylesheet entry point
+│       ├── default_theme.css # Base shadcn theme tokens
 │       └── globals.css       # Tailwind v4 + brand tokens for light/dark
 ├── server/                   # Express backend
 │   ├── package.json          # express + cors + pg (helmet hoisted from root)

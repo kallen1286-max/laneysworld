@@ -4,7 +4,7 @@ import { Button } from './components/ui/button';
 import { Card, CardContent } from './components/ui/card';
 import { ScienceFlowchart } from './components/science-flowchart';
 import { AnimatedPoem } from './components/animated-poem';
-import { Heart, Brain, Star, Instagram, X, Facebook, BookOpen, Dna, Microscope, Hospital, MapPin, Phone, Mail, ExternalLink, AlertTriangle, XCircle, ArrowRight, Stethoscope, BookMarked, MessageSquare, Share2 } from 'lucide-react';
+import { Heart, Star, Instagram, X, Facebook, BookOpen, Hospital, MapPin, Phone, Mail, ExternalLink, ArrowRight, Stethoscope, BookMarked, MessageSquare, Share2 } from 'lucide-react';
 import { motion } from 'motion/react';
 // Original Figma export referenced baca29e45...png, which was not included in the asset bundle.
 // Reusing the existing "Delaney with dad" hero image for the JSON-LD schema metadata below.
@@ -39,7 +39,7 @@ const FeedbackModal = lazy(() =>
 const PrivacyPolicy = lazy(() =>
   import('./components/PrivacyPolicy').then((m) => ({ default: m.PrivacyPolicy })),
 );
-import { toast } from 'sonner@2.0.3';
+import { toast } from 'sonner';
 
 // Donation URL
 const DONATION_URL = 'https://www.gofundme.com/f/morgans-fight-to-find-a-cure-for-bpan';
